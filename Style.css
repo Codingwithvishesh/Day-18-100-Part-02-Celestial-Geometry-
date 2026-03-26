@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  background-color: #000;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  /* Filter lagane se blue color aur vibrant dikhega video mein */
+  filter: saturate(1.5) brightness(1.2) contrast(1.1);
+}
